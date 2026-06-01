@@ -1,0 +1,13 @@
+Es importante que las comunidades e iniciativas ciudadanas puedan construir herramientas tecnológicas propias 
+utilizando tecnologías abiertas como Node.js porque les permite responder a sus necesidades reales sin depender 
+completamente de empresas externas. Estas tecnologías son accesibles, gratuitas y cuentan con amplias comunidades 
+de apoyo que facilitan el aprendizaje y el desarrollo de soluciones digitales.
+Además, permiten crear plataformas para compartir información, organizar actividades comunitarias, gestionar proyectos 
+y fortalecer la participación ciudadana. Al desarrollar sus propias herramientas, las comunidades tienen mayor control 
+sobre sus datos, pueden adaptarlas a sus contextos específicos y garantizar que respondan a las características culturales 
+y sociales de su entorno. Las tecnologías abiertas también fomentan la innovación, el trabajo colaborativo y el intercambio
+de conocimientos entre las personas. Esto contribuye a reducir brechas digitales y a fortalecer las capacidades tecnológicas 
+locales. De igual manera, promueven la transparencia y la sostenibilidad de los proyectos, ya que cualquier persona puede revisar,
+mejorar o ampliar el código. En un mundo cada vez más digital, contar con herramientas tecnológicas propias fortalece la autonomía 
+de las comunidades, impulsa la inclusión digital y facilita la construcción de soluciones que generen un impacto positivo en 
+la sociedad.
